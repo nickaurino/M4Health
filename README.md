@@ -22,8 +22,8 @@ I built the **TikTok data pipeline**: the scraping system that collected **500K+
 
 ## Links
 
-- 📄 [Read the paper](https://workshop-proceedings.icwsm.org/abstract.php?id=2026_43)
-- 🔗 [DOI](https://doi.org/10.36190/2026.43)
+- [Read the paper](https://workshop-proceedings.icwsm.org/abstract.php?id=2026_43)
+- [DOI](https://doi.org/10.36190/2026.43)
 
 ## Tech
 
